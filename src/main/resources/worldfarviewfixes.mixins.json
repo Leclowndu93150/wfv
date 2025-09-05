@@ -5,8 +5,14 @@
   "compatibilityLevel": "JAVA_8",
   "refmap": "worldfarviewfixes.refmap.json",
   "mixins": [
+    "FarPlaneLODMixin",
+    "ModClientEventsMixin",
+    "ModClientEventsShaderMixin"
   ],
   "client": [
+    "FogRendererMixin",
+    "LevelRendererMixin",
+    "WorldFarPlaneClientMixin"
   ],
   "injectors": {
     "defaultRequire": 1
